@@ -1,0 +1,9 @@
+﻿path,true,pred,prob,correct
+Fruit-Images-Dataset-master/Test/Apple Red Yellow 2/204_100.jpg,Apple Red Yellow 2,Apple Red Yellow 2,1.0,True
+Fruit-Images-Dataset-master/Test/Pepino/r_251_100.jpg,Pepino,Pepino,0.9985,True
+Fruit-Images-Dataset-master/Test/Raspberry/r_304_100.jpg,Raspberry,Raspberry,1.0,True
+Fruit-Images-Dataset-master/Test/Pear Monster/r_203_100.jpg,Pear Monster,Pear Monster,0.9997,True
+Fruit-Images-Dataset-master/Test/Kumquats/267_100.jpg,Kumquats,Kumquats,0.9999,True
+Fruit-Images-Dataset-master/Test/Lemon Meyer/159_100.jpg,Lemon Meyer,Lemon Meyer,1.0,True
+Fruit-Images-Dataset-master/Test/Apple Red Yellow 2/r2_203_100.jpg,Apple Red Yellow 2,Apple Red Yellow 2,1.0,True
+Fruit-Images-Dataset-master/Test/Plum 2/87_100.jpg,Plum 2,Plum 2,1.0,True

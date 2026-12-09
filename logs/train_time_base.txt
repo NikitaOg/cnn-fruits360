@@ -1,0 +1,4 @@
+model=fruits360_cnn_base
+epochs_run=7
+train_seconds=248.2
+best_val_accuracy=0.9999

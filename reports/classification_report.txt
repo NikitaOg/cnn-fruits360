@@ -1,0 +1,137 @@
+                     precision    recall  f1-score   support
+
+     Apple Braeburn      0.909     0.970     0.938       164
+ Apple Crimson Snow      1.000     1.000     1.000       148
+     Apple Golden 1      1.000     1.000     1.000       160
+     Apple Golden 2      1.000     1.000     1.000       164
+     Apple Golden 3      0.942     1.000     0.970       161
+ Apple Granny Smith      1.000     1.000     1.000       164
+    Apple Pink Lady      1.000     1.000     1.000       152
+        Apple Red 1      1.000     1.000     1.000       164
+        Apple Red 2      1.000     0.976     0.988       164
+        Apple Red 3      1.000     1.000     1.000       144
+Apple Red Delicious      1.000     1.000     1.000       166
+ Apple Red Yellow 1      1.000     1.000     1.000       164
+ Apple Red Yellow 2      1.000     1.000     1.000       219
+            Apricot      1.000     1.000     1.000       164
+            Avocado      1.000     1.000     1.000       143
+       Avocado ripe      1.000     1.000     1.000       166
+             Banana      1.000     1.000     1.000       166
+ Banana Lady Finger      1.000     1.000     1.000       152
+         Banana Red      1.000     1.000     1.000       166
+           Beetroot      0.959     0.933     0.946       150
+          Blueberry      0.994     1.000     0.997       154
+       Cactus fruit      1.000     1.000     1.000       166
+       Cantaloupe 1      1.000     1.000     1.000       164
+       Cantaloupe 2      1.000     1.000     1.000       164
+          Carambula      1.000     1.000     1.000       166
+        Cauliflower      1.000     1.000     1.000       234
+           Cherry 1      1.000     1.000     1.000       164
+           Cherry 2      1.000     1.000     1.000       246
+     Cherry Rainier      1.000     1.000     1.000       246
+   Cherry Wax Black      1.000     1.000     1.000       164
+     Cherry Wax Red      1.000     1.000     1.000       164
+  Cherry Wax Yellow      1.000     1.000     1.000       164
+           Chestnut      0.987     0.974     0.980       153
+         Clementine      1.000     1.000     1.000       166
+              Cocos      1.000     0.982     0.991       166
+               Corn      1.000     0.600     0.750       150
+          Corn Husk      1.000     0.740     0.851       154
+      Cucumber Ripe      1.000     1.000     1.000       130
+    Cucumber Ripe 2      1.000     1.000     1.000       156
+              Dates      1.000     1.000     1.000       166
+           Eggplant      0.970     0.840     0.900       156
+                Fig      1.000     1.000     1.000       234
+        Ginger Root      1.000     1.000     1.000        99
+         Granadilla      1.000     1.000     1.000       166
+         Grape Blue      0.997     1.000     0.998       328
+         Grape Pink      1.000     1.000     1.000       164
+        Grape White      0.878     1.000     0.935       166
+      Grape White 2      1.000     1.000     1.000       166
+      Grape White 3      1.000     1.000     1.000       164
+      Grape White 4      1.000     1.000     1.000       158
+    Grapefruit Pink      1.000     1.000     1.000       166
+   Grapefruit White      1.000     1.000     1.000       164
+              Guava      1.000     1.000     1.000       166
+           Hazelnut      1.000     1.000     1.000       157
+        Huckleberry      1.000     1.000     1.000       166
+               Kaki      1.000     1.000     1.000       166
+               Kiwi      1.000     1.000     1.000       156
+           Kohlrabi      1.000     1.000     1.000       157
+           Kumquats      1.000     1.000     1.000       166
+              Lemon      1.000     1.000     1.000       164
+        Lemon Meyer      1.000     1.000     1.000       166
+              Limes      1.000     1.000     1.000       166
+             Lychee      1.000     1.000     1.000       166
+          Mandarine      1.000     1.000     1.000       166
+              Mango      1.000     1.000     1.000       166
+          Mango Red      1.000     1.000     1.000       142
+          Mangostan      1.000     1.000     1.000       102
+           Maracuja      1.000     1.000     1.000       166
+ Melon Piel de Sapo      1.000     1.000     1.000       246
+           Mulberry      1.000     1.000     1.000       164
+          Nectarine      0.968     0.921     0.944       164
+     Nectarine Flat      1.000     1.000     1.000       160
+         Nut Forest      1.000     1.000     1.000       218
+          Nut Pecan      1.000     1.000     1.000       178
+          Onion Red      1.000     1.000     1.000       150
+   Onion Red Peeled      1.000     1.000     1.000       155
+        Onion White      0.716     1.000     0.834       146
+             Orange      1.000     1.000     1.000       160
+             Papaya      1.000     1.000     1.000       164
+      Passion Fruit      1.000     1.000     1.000       166
+              Peach      0.994     1.000     0.997       164
+            Peach 2      0.908     1.000     0.952       246
+         Peach Flat      1.000     0.988     0.994       164
+               Pear      1.000     0.939     0.969       164
+             Pear 2      1.000     0.875     0.933       232
+         Pear Abate      1.000     1.000     1.000       166
+       Pear Forelle      1.000     1.000     1.000       234
+        Pear Kaiser      1.000     1.000     1.000       102
+       Pear Monster      1.000     1.000     1.000       166
+           Pear Red      1.000     1.000     1.000       222
+         Pear Stone      0.956     1.000     0.977       237
+      Pear Williams      1.000     1.000     1.000       166
+             Pepino      1.000     1.000     1.000       166
+       Pepper Green      0.993     1.000     0.997       148
+      Pepper Orange      1.000     1.000     1.000       234
+         Pepper Red      1.000     1.000     1.000       222
+      Pepper Yellow      1.000     1.000     1.000       222
+           Physalis      1.000     1.000     1.000       164
+ Physalis with Husk      0.982     1.000     0.991       164
+          Pineapple      1.000     1.000     1.000       166
+     Pineapple Mini      1.000     1.000     1.000       163
+       Pitahaya Red      1.000     1.000     1.000       166
+               Plum      1.000     1.000     1.000       151
+             Plum 2      1.000     1.000     1.000       142
+             Plum 3      0.968     1.000     0.984       304
+        Pomegranate      1.000     1.000     1.000       164
+     Pomelo Sweetie      1.000     1.000     1.000       153
+         Potato Red      1.000     0.960     0.980       150
+  Potato Red Washed      1.000     1.000     1.000       151
+       Potato Sweet      0.986     0.960     0.973       150
+       Potato White      0.955     1.000     0.977       150
+             Quince      1.000     1.000     1.000       166
+           Rambutan      1.000     1.000     1.000       164
+          Raspberry      1.000     1.000     1.000       166
+         Redcurrant      1.000     1.000     1.000       164
+              Salak      0.982     1.000     0.991       162
+         Strawberry      1.000     1.000     1.000       164
+   Strawberry Wedge      1.000     0.988     0.994       246
+          Tamarillo      1.000     1.000     1.000       166
+            Tangelo      1.000     1.000     1.000       166
+           Tomato 1      1.000     1.000     1.000       246
+           Tomato 2      0.983     1.000     0.991       225
+           Tomato 3      1.000     0.984     0.992       246
+           Tomato 4      1.000     1.000     1.000       160
+  Tomato Cherry Red      1.000     1.000     1.000       164
+       Tomato Heart      1.000     1.000     1.000       228
+      Tomato Maroon      1.000     1.000     1.000       127
+      Tomato Yellow      1.000     1.000     1.000       153
+ Tomato not Ripened      0.845     1.000     0.916       158
+             Walnut      0.992     1.000     0.996       249
+         Watermelon      1.000     1.000     1.000       157
+
+           accuracy                          0.990     22688
+          macro avg      0.991     0.990     0.990     22688
+       weighted avg      0.991     0.990     0.990     22688

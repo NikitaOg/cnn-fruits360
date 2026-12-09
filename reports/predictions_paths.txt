@@ -1,0 +1,8 @@
+Fruit-Images-Dataset-master/Test/Apple Red Yellow 2/204_100.jpg
+Fruit-Images-Dataset-master/Test/Pepino/r_251_100.jpg
+Fruit-Images-Dataset-master/Test/Raspberry/r_304_100.jpg
+Fruit-Images-Dataset-master/Test/Pear Monster/r_203_100.jpg
+Fruit-Images-Dataset-master/Test/Kumquats/267_100.jpg
+Fruit-Images-Dataset-master/Test/Lemon Meyer/159_100.jpg
+Fruit-Images-Dataset-master/Test/Apple Red Yellow 2/r2_203_100.jpg
+Fruit-Images-Dataset-master/Test/Plum 2/87_100.jpg

@@ -1,0 +1,6 @@
+metric,value
+test_loss,0.0419
+test_accuracy,0.9901
+eval_seconds,10.2
+train_seconds,248.2
+epochs_run,7.0

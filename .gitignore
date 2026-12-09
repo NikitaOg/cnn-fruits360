@@ -1,0 +1,15 @@
+# Вспомогательные артефакты Colab
+HOWTO_COLAB.md
+
+# Лишние копии моделей из архива (в репозиторий идут только две финальные)
+models/best_cnn.keras
+models/best_cnn_aug.keras
+
+# Датасет в git не коммитим (796 МБ), ссылка на источник в README
+Fruit-Images-Dataset-master/
+*.zip
+
+# Служебное
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
