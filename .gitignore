@@ -13,3 +13,5 @@ Fruit-Images-Dataset-master/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+
+notebooks/cnn_fruits360_colab_2.ipynb
